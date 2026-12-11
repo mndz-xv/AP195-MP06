@@ -1,7 +1,7 @@
 # MP06: 1D Nagel-Schreckenberg (NaSch) Traffic Simulation Model
 
 **Course:** Complex Systems / Physics 195 (202627s1)  
-**Author:** James Alan Mendoza (`20yy-12345`)
+**Author:** James Alan Mendoza (`2024-03633`)
 
 ## Overview
 
